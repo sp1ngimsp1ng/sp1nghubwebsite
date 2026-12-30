@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sp1ng Hub | Next-Gen Roblox Scripts</title>
+    <title>Sp1ng Hub | Next-Gen Roblox Scripts (Archived)</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -90,6 +90,19 @@
     <!-- Interactive Snowfall Canvas -->
     <canvas id="snowCanvas"></canvas>
 
+    <!-- Shutdown Notice Banner -->
+    <div class="relative z-50 bg-amber-500/15 border-b border-amber-400/40 backdrop-blur-md px-6 py-3">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 text-center text-xs sm:text-sm text-amber-200">
+            <span class="inline-flex items-center gap-1.5 font-mono font-semibold text-amber-300 uppercase tracking-wider shrink-0">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                Archive Notice
+            </span>
+            <p class="text-amber-100/90">
+                The Sp1ng Hub loader shut down a few months ago. No new scripts are being released, support and updates have ended, and existing scripts may throw errors or fail to load.
+            </p>
+        </div>
+    </div>
+
     <!-- Navigation Header -->
     <header class="sticky top-0 z-50 glass-card border-b border-gray-800/50 px-6 py-4">
         <div class="max-w-6xl mx-auto flex justify-between items-center">
@@ -98,213 +111,221 @@
                     S
                 </div>
                 <div class="flex flex-col">
-                <span class="text-2xl font-extrabold tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-neonCyan via-white to-neonPurple">
-                    SP1NG HUB
-                </span>
-                <span class="text-[10px] font-mono text-neonCyan -mt-1 tracking-widest font-semibold uppercase">Official Loader</span>
+                    <span class="text-2xl font-extrabold tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-neonCyan via-white to-neonPurple">
+                        SP1NG HUB
+                    </span>
+                    <span class="text-[10px] font-mono text-amber-400 -mt-1 tracking-widest font-semibold uppercase">Archived Loader</span>
+                </div>
             </div>
-        </div>
         
-        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
-            <a href="#home" class="hover:text-neonCyan transition-colors">Home</a>
-            <a href="#scripts" class="hover:text-neonCyan transition-colors">Script Loader</a>
-            <a href="#games" class="hover:text-neonCyan transition-colors">Supported Games</a>
-            <a href="#executors" class="hover:text-neonCyan transition-colors">Executors</a>
-            <a href="#features" class="hover:text-neonCyan transition-colors">Features</a>
-        </nav>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
+                <a href="#home" class="hover:text-neonCyan transition-colors">Home</a>
+                <a href="#scripts" class="hover:text-neonCyan transition-colors">Script Loader</a>
+                <a href="#games" class="hover:text-neonCyan transition-colors">Supported Games</a>
+                <a href="#executors" class="hover:text-neonCyan transition-colors">Executors</a>
+                <a href="#features" class="hover:text-neonCyan transition-colors">Features</a>
+            </nav>
 
-        <a href="#scripts" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-neonCyan to-blue-600 text-black font-semibold hover:opacity-90 transition-all neon-glow-cyan text-sm">
-            Get Script
-        </a>
-    </div>
-</header>
-
-<!-- Hero Section -->
-<section id="home" class="relative pt-20 pb-16 px-6 z-20">
-    <div class="max-w-4xl mx-auto text-center space-y-8">
-        <div class="flex flex-wrap items-center justify-center gap-3">
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-xs text-neonCyan font-mono border border-neonCyan/30">
-                <span class="w-2 h-2 rounded-full bg-neonCyan animate-ping"></span>
-                Compatible with modern executors
-            </div>
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-xs text-neonPurple font-mono border border-neonPurple/40 bg-neonPurple/10">
-                <i class="fa-solid fa-fire text-amber-400"></i>
-                99 Nights in the Forest script released
-            </div>
-        </div>
-        
-        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-white leading-tight">
-            Dominate Roblox With <br>
-            <span class="bg-clip-text text-transparent bg-gradient-to-r from-neonCyan via-cyan-200 to-neonPurple">
-                Sp1ng Hub
-            </span>
-        </h1>
-        
-        <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed">
-            High-performance Roblox scripts & loaders. Supporting Catch the Artist, Huss Valley, & Many More!
-        </p>
-
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-            <a href="#scripts" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-neonCyan to-neonPurple text-black font-bold text-lg hover:scale-105 transition-transform neon-glow-cyan flex items-center justify-center gap-2">
-                <i class="fa-solid fa-terminal"></i> Get Script Loader
+            <a href="#scripts" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-neonCyan to-blue-600 text-black font-semibold hover:opacity-90 transition-all neon-glow-cyan text-sm">
+                Get Script
             </a>
-            <div class="px-6 py-4 rounded-xl glass-card text-xs text-gray-300 border border-gray-800 flex items-center gap-2">
-                <i class="fa-solid fa-circle-check text-emerald-400"></i> Tested on Opiumware & Delta
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-20 pb-16 px-6 z-20">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-xs text-neonCyan font-mono border border-neonCyan/30">
+                    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                    Loader shut down • No updates
+                </div>
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-xs text-amber-300 font-mono border border-amber-400/40 bg-amber-500/10">
+                    <i class="fa-solid fa-box-archive"></i>
+                    No newly released scripts • May error
+                </div>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-white leading-tight">
+                Dominate Roblox With <br>
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-neonCyan via-cyan-200 to-neonPurple">
+                    Sp1ng Hub
+                </span>
+            </h1>
+            
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed">
+                Legacy archive for Sp1ng Hub Roblox scripts & loaders (previously covering Catch the Artist, Huss Valley, and more). No further updates are planned and scripts may encounter errors.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                <a href="#scripts" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-neonCyan to-neonPurple text-black font-bold text-lg hover:scale-105 transition-transform neon-glow-cyan flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-terminal"></i> Get Script Loader
+                </a>
+                <div class="px-6 py-4 rounded-xl glass-card text-xs text-amber-200 border border-amber-400/30 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-exclamation text-amber-400"></i> Discontinued — errors expected
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- Script Section (SINGLE LOADER ONLY) -->
-<section id="scripts" class="py-16 px-6 z-20">
-    <div class="max-w-4xl mx-auto space-y-10">
-        <div class="text-center">
-            <h2 class="text-3xl font-bold text-white mb-2">Sp1ng Hub Universal Loader</h2>
-            <p class="text-gray-400 text-sm">Supports Catch the Artist, Huss Valley & Many More! Copy the single loadstring below into your executor.</p>
-        </div>
+    <!-- Script Section (SINGLE LOADER ONLY) -->
+    <section id="scripts" class="py-16 px-6 z-20">
+        <div class="max-w-4xl mx-auto space-y-10">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-white mb-2">Sp1ng Hub Universal Loader</h2>
+                <p class="text-gray-400 text-sm">Archived loader kept for reference. This loader will not receive updates, no new scripts are being released, and execution may result in errors.</p>
+            </div>
 
-        <!-- Single Unified Loader Card -->
-        <div class="glass-card rounded-2xl p-6 md:p-8 border border-neonCyan/40 neon-glow-cyan relative">
-            <div class="flex flex-wrap items-center justify-between pb-4 border-b border-gray-800 gap-2">
-                <div class="flex items-center gap-3">
-                    <div class="flex gap-1.5">
-                        <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
-                        <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
-                        <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
+            <!-- Single Unified Loader Card -->
+            <div class="glass-card rounded-2xl p-6 md:p-8 border border-neonCyan/40 neon-glow-cyan relative">
+                <div class="flex flex-wrap items-center justify-between pb-4 border-b border-gray-800 gap-2">
+                    <div class="flex items-center gap-3">
+                        <div class="flex gap-1.5">
+                            <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
+                        </div>
+                        <span class="text-sm font-bold font-mono text-white ml-2">sp1ng_loader.txt</span>
                     </div>
-                    <span class="text-sm font-bold font-mono text-white ml-2">sp1ng_loader.txt</span>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-amber-500/15 text-amber-300 font-mono border border-amber-400/40">
+                            Shut Down • No Updates
+                        </span>
+                        <span class="text-xs px-2.5 py-1 rounded-md bg-neonCyan/10 text-neonCyan font-mono border border-neonCyan/30">
+                            Universal Loader
+                        </span>
+                    </div>
                 </div>
-                <div class="flex gap-2">
-                    <span class="text-xs px-2.5 py-1 rounded-md bg-neonPurple/20 text-neonPurple font-mono border border-neonPurple/40">
-                        Huss Valley Released
-                    </span>
-                    <span class="text-xs px-2.5 py-1 rounded-md bg-neonCyan/10 text-neonCyan font-mono border border-neonCyan/30">
-                        Universal Loader
-                    </span>
-                </div>
-            </div>
 
-            <!-- Code Display Box -->
-            <div class="mt-6 p-4 rounded-xl bg-black/70 border border-gray-800 font-mono text-sm overflow-x-auto text-emerald-400 flex items-center justify-between gap-4">
-                <code id="scriptCode1" class="whitespace-nowrap select-all">
+                <!-- Inline Notice Inside Loader Card -->
+                <div class="mt-5 p-3.5 rounded-xl bg-amber-500/10 border border-amber-400/30 text-xs text-amber-200 flex items-start gap-3">
+                    <i class="fa-solid fa-circle-info text-amber-400 mt-0.5 shrink-0"></i>
+                    <span>
+                        <strong>Notice:</strong> Sp1ng Hub is no longer maintained. There are no released scripts going forward, auto-updates are inactive, and running this loadstring can cause errors.
+                    </span>
+                </div>
+
+                <!-- Code Display Box -->
+                <div class="mt-4 p-4 rounded-xl bg-black/70 border border-gray-800 font-mono text-sm overflow-x-auto text-emerald-400 flex items-center justify-between gap-4">
+                    <code id="scriptCode1" class="whitespace-nowrap select-all">
 loadstring(game:HttpGet("https://flowauth.net/v1/loaders/e25a1868cdbf1fbdb3697cc06ee1cd52.lua"))()
-                </code>
-            </div>
-
-            <!-- Action Controls -->
-            <div class="mt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-                <div class="flex items-center gap-2 text-xs text-gray-400">
-                    <i class="fa-solid fa-shield-halved text-neonCyan"></i>
-                    <span>Compatible with modern executors</span>
+                    </code>
                 </div>
 
-                <button onclick="copyScriptCode('scriptCode1', this)" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-neonCyan via-cyan-400 to-neonPurple text-black font-bold hover:opacity-90 transition-all flex items-center justify-center gap-2 text-base">
-                    <i class="fa-regular fa-copy copy-icon"></i>
-                    <span class="copy-text">Copy Script</span>
-                </button>
+                <!-- Action Controls -->
+                <div class="mt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div class="flex items-center gap-2 text-xs text-amber-300/90">
+                        <i class="fa-solid fa-triangle-exclamation text-amber-400"></i>
+                        <span>Archived loader — may fail or throw errors</span>
+                    </div>
+
+                    <button onclick="copyScriptCode('scriptCode1', this)" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-neonCyan via-cyan-400 to-neonPurple text-black font-bold hover:opacity-90 transition-all flex items-center justify-center gap-2 text-base">
+                        <i class="fa-regular fa-copy copy-icon"></i>
+                        <span class="copy-text">Copy Script</span>
+                    </button>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- Supported Games Section -->
-<section id="games" class="py-16 px-6 z-20">
-    <div class="max-w-6xl mx-auto">
-        <div class="text-center mb-12">
-            <h2 class="text-3xl font-bold text-white">Supported Games</h2>
-            <p class="text-gray-400 text-sm mt-2">Discover all the Roblox experiences fully supported and optimized by Sp1ng Hub.</p>
+    <!-- Supported Games Section -->
+    <section id="games" class="py-16 px-6 z-20">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white">Supported Games (Legacy)</h2>
+                <p class="text-gray-400 text-sm mt-2">Previously listed Roblox experiences. No new scripts are released, and scripts for these games may now error.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                <!-- Game 1 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">99 Nights in the Forest</span>
+                </div>
+
+                <!-- Game 2 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-bone"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Throw Food for Animals</span>
+                </div>
+
+                <!-- Game 3 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-mountain-sun"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Huss Valley</span>
+                </div>
+
+                <!-- Game 4 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-person-falling"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Ragdoll Physics</span>
+                </div>
+
+                <!-- Game 5 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-baseball-bat-ball"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Blade Ball</span>
+                </div>
+
+                <!-- Game 6 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Catch the Artist</span>
+                </div>
+
+                <!-- Game 7 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-chess-board"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Chaos Jenga</span>
+                </div>
+
+                <!-- Game 8 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-user-secret"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Murder Mystery 2</span>
+                </div>
+
+                <!-- Game 9 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-hand"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Guess The Slapper</span>
+                </div>
+
+                <!-- Game 10 -->
+                <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-futbol"></i>
+                    </div>
+                    <span class="text-sm font-semibold text-white">Illegal Soccer</span>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-            <!-- Game 1 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-tree"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">99 Nights in the Forest</span>
-            </div>
-
-            <!-- Game 2 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-bone"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Throw Food for Animals</span>
-            </div>
-
-            <!-- Game 3 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-mountain-sun"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Huss Valley</span>
-            </div>
-
-            <!-- Game 4 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-person-falling"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Ragdoll Physics</span>
-            </div>
-
-            <!-- Game 5 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-baseball-bat-ball"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Blade Ball</span>
-            </div>
-
-            <!-- Game 6 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-palette"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Catch the Artist</span>
-            </div>
-
-            <!-- Game 7 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-chess-board"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Chaos Jenga</span>
-            </div>
-
-            <!-- Game 8 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-user-secret"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Murder Mystery 2</span>
-            </div>
-
-            <!-- Game 9 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonCyan/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonCyan/10 text-neonCyan flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-hand"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Guess The Slapper</span>
-            </div>
-
-            <!-- Game 10 -->
-            <div class="glass-card p-4 rounded-xl border border-gray-800 hover:border-neonPurple/50 transition-all flex items-center gap-3">
-                <div class="w-10 h-10 rounded-lg bg-neonPurple/10 text-neonPurple flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-futbol"></i>
-                </div>
-                <span class="text-sm font-semibold text-white">Illegal Soccer</span>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Executor Compatibility Section -->
-<section id="executors" class="py-12 px-6 z-20">
+    <!-- Executor Compatibility Section -->
+    <section id="executors" class="py-12 px-6 z-20">
         <div class="max-w-4xl mx-auto glass-card p-6 md:p-8 rounded-2xl border border-gray-800 text-center space-y-6">
-            <h3 class="text-2xl font-bold text-white">Tested Executors</h3>
+            <h3 class="text-2xl font-bold text-white">Tested Executors (Historical)</h3>
             <p class="text-gray-400 text-sm max-w-xl mx-auto">
-                Sp1ng Hub has been tested and verified to run smoothly on the following executors:
+                Sp1ng Hub was previously tested on the executors below prior to shutdown. Compatibility is no longer maintained and scripts may error:
             </p>
             <div class="flex flex-wrap justify-center items-center gap-4 pt-2">
                 <span class="px-6 py-3 rounded-xl bg-black/60 border border-neonCyan text-sm font-mono text-neonCyan neon-glow-cyan font-bold">Opiumware</span>
@@ -318,7 +339,7 @@ loadstring(game:HttpGet("https://flowauth.net/v1/loaders/e25a1868cdbf1fbdb3697cc
         <div class="max-w-6xl mx-auto">
             <div class="text-center mb-12">
                 <h2 class="text-3xl font-bold text-white">Why Choose Sp1ng Hub?</h2>
-                <p class="text-gray-400 text-sm mt-2">Engineered for speed, reliability, and maximum efficiency.</p>
+                <p class="text-gray-400 text-sm mt-2">Historical overview — service discontinued, no updates, and scripts can get errors.</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-6">
@@ -329,7 +350,7 @@ loadstring(game:HttpGet("https://flowauth.net/v1/loaders/e25a1868cdbf1fbdb3697cc
                     </div>
                     <h3 class="text-xl font-semibold text-white mb-2">Lightning Fast Execution</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        Optimized Lua code designed to execute instantly without causing frame drops or high latency.
+                        Originally designed for quick Lua execution, though unmaintained scripts may now throw runtime or loader errors.
                     </p>
                 </div>
 
@@ -338,9 +359,9 @@ loadstring(game:HttpGet("https://flowauth.net/v1/loaders/e25a1868cdbf1fbdb3697cc
                     <div class="w-12 h-12 rounded-xl bg-neonPurple/10 text-neonPurple flex items-center justify-center text-xl mb-4">
                         <i class="fa-solid fa-lock-open"></i>
                     </div>
-                    <h3 class="text-xl font-semibold text-white mb-2">Advanced Bypasses</h3>
+                    <h3 class="text-xl font-semibold text-white mb-2">No Active Bypasses</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        Equipped with custom bypasses tailored for popular game anticheats to ensure safe execution.
+                        Past bypasses are no longer maintained and there are no released scripts to patch game changes.
                     </p>
                 </div>
 
@@ -349,9 +370,9 @@ loadstring(game:HttpGet("https://flowauth.net/v1/loaders/e25a1868cdbf1fbdb3697cc
                     <div class="w-12 h-12 rounded-xl bg-neonCyan/10 text-neonCyan flex items-center justify-center text-xl mb-4">
                         <i class="fa-solid fa-arrows-rotate"></i>
                     </div>
-                    <h3 class="text-xl font-semibold text-white mb-2">Cloud Auto-Updates</h3>
+                    <h3 class="text-xl font-semibold text-white mb-2">Updates Discontinued</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        Always stay updated! The cloud loader guarantees you always get the latest version without re-copying links.
+                        This loader will not get updates anymore. Because the loader shut down months ago, remote endpoints may fail or error.
                     </p>
                 </div>
             </div>
@@ -362,14 +383,14 @@ loadstring(game:HttpGet("https://flowauth.net/v1/loaders/e25a1868cdbf1fbdb3697cc
     <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
         <div class="glass-card px-5 py-3 rounded-xl border border-neonCyan text-white text-sm flex items-center gap-3 neon-glow-cyan">
             <i class="fa-solid fa-circle-check text-neonCyan text-lg"></i>
-            <span>Script copied to clipboard!</span>
+            <span>Script copied to clipboard! (Archived — may error)</span>
         </div>
     </div>
 
     <!-- Footer -->
     <footer class="py-8 px-6 z-20 border-t border-gray-800/60 glass-card mt-12">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
-            <p>© 2026 Sp1ng Hub. All rights reserved.</p>
+            <p>© 2026 Sp1ng Hub. Archived — no updates or active support.</p>
             <div class="flex gap-6">
                 <a href="#" class="hover:text-neonCyan transition-colors">Terms of Service</a>
                 <a href="#" class="hover:text-neonCyan transition-colors">Privacy Policy</a>
